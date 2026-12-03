@@ -11,6 +11,8 @@ srctree=$(LIBOS_DIR)/../../
 
 CC=gcc
 
+#CC=/home/xq/Simulator/prjDce/buildrump.sh/obj/tooldir/bin/x86_64--netbsd-gcc
+
 all: $(NUSE_LIB) $(SIM_LIB) $(RUMP_HIJACK_LIB) $(RUMP_CLIENT_LIB)
 
 clean:

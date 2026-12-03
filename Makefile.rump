@@ -46,25 +46,12 @@ quiet_cmd_gitrump = GIT	$@
 		      git submodule init; \
 		      git submodule update rump ;\
 		    fi ;\
-		    rm -f git-sparse ;\
-		    wget --no-check-certificate -q \
-		    https://raw.githubusercontent.com/icoxfog417/git-sparse/master/git-sparse \
-		    -O git-sparse ;\
-		    sed -i "s/\/bin\/sh/\/bin\/bash/" git-sparse ;\
-		    chmod +x git-sparse ;\
-		    PATH=${PATH}:. git sparse
 
 git-sparse:
-	$(QUIET_GEN) wget --no-check-certificate -q \
-	https://raw.githubusercontent.com/icoxfog417/git-sparse/master/git-sparse \
-	-O git-sparse ;\
-	sed -i "s/\/bin\/sh/\/bin\/bash/" git-sparse ;\
-	chmod +x git-sparse
+	echo "skip 000"
 
 $(RUMP_TOP): git-sparse
-	$(QUIET_GEN) git submodule init ;\
-	git submodule update rump ;\
-	PATH=${PATH}:. git sparse
+	echo "skip..."
 
 
 $(RUMPUSER_CONF_H): $(RUMP_TOP)

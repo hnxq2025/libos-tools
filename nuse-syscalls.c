@@ -11,7 +11,7 @@
 #include <rumpuser_port.h>
 #include <rump/rump.h> /* XXX: for rfork flags */
 #include <rump/rumpuser.h>
-#include <sys/syscallargs.h>
+#include "syscallargs.h"
 #include "generated/utsrelease.h"
 #include "generated/compile.h"
 
